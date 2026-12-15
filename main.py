@@ -1,3 +1,5 @@
+"""Write the same-face image formula entry (998 chars, gate 1-1000)."""
+
 import os
 
 ENTRY = """Paste locks unchanged; edit [slots] only.
